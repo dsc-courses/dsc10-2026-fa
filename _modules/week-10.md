@@ -64,5 +64,5 @@ days:
       - name: SUR
         type: survey
         title: SETs and End-of-Quarter Survey (due 8AM)
-        url:
+        url: https://forms.gle/STaDzXs2PVvfTT5J7
 ---

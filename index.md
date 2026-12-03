@@ -14,8 +14,8 @@ nav_order: 1
 {{ site.staffersnobio }}
 
 
-{: .success }
-The Final Project is now released. Access it under Week 10 below. Start on it early!
+<!--{: .success }
+The Final Project is now released. Access it under Week 10 below. Start on it early!-->
 
 <!--{: .success }
 On Monday 11/23, Peter's 10am class is cancelled and he will be teaching at 9am on Zoom. See Campuswire post for the Zoom link. All students are welcome to attend the Zoom class regardless of which section you are officially registered in. Students are also welcome to attend either of Janine's lectures. -->
@@ -28,10 +28,13 @@ On Monday 11/23, Peter's 10am class is cancelled and he will be teaching at 9am 
 <!--{: .warning }
 This site is **under construction**. Anything you read here is not finalized. This disclaimer will be removed when the site is ready for Spring 2026.-->
 
-<!--{: .success }
->The Final Exam is **this Saturday, June 6th from 3 to 6PM in Pepper Canyon 106**. See [Campuswire](https://campuswire.com/c/G65427605/feed/211) for more details!
+{: .success }
+>The Final Exam is **this Saturday, December 5th from 3 to 6PM**. See [Campuswire](https://campuswire.com/c/G77306E01/feed/502) for more details!
 >
->Earn 1 participation point by filling out both [SETs](https://academicaffairs.ucsd.edu/Modules/Evals/) and the internal [End-of-Quarter Survey](https://forms.gle/BoRKzpGu7eduDUUT6) before Saturday, June 6th at 8AM.-->
+Earn 1% extra credit by taking a post-course assessment in this Friday's laboratory section and completing [this survey](https://sdsu.co1.qualtrics.com/jfe/form/SV_0Hd1vUhwoDJfTOS) before Sunday, December 6th at 11:59PM.
+>
+>Earn 1 participation point by filling out both [SETs](https://academicaffairs.ucsd.edu/Modules/Evals/) and the internal [End-of-Quarter Survey](https://forms.gle/STaDzXs2PVvfTT5J7) before Saturday, December 5th at 8AM.
+
 
 
 <!--{: .success }
