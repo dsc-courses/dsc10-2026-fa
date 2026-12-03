@@ -38,9 +38,9 @@ days:
         type: lecture
         title: Review
         "001": resources/lectures/review/janine_10am.pdf
-        # "002": resources/lectures/review/
+        "002": resources/lectures/review/peter_9am.pdf
         "003": resources/lectures/review/janine_11am.pdf
-        # "004": resources/lectures/review/
+        "004": resources/lectures/review/peter_10am.pdf
   - date: 2026-12-3
     events:
       - name: PROJ
